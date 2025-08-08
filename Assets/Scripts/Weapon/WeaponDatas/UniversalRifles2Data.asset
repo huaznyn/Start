@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a050fd4f1436aaf418cc999e40cb1d63, type: 3}
+  m_Name: UniversalRifles2Data
+  m_EditorClassIdentifier: 
+  weaponName: "\u5C04\u624B\u6B65\u67AA"
+  prefab: {fileID: 9123239264082400571, guid: 2101426e3beda6244bf445be8597affe, type: 3}
+  damage: 40
+  fireRate: 500
+  maxAmmo: 25
+  muzzleVelocity: 30
+  bulletPrefab: {fileID: 8583833292836419624, guid: 4dce58a37eecced40b67f0d4f55c8245, type: 3}
+  reloadTime: 3
+  sprite: {fileID: 21300000, guid: acca2c0594868a6458abbe9e56292cb5, type: 3}
